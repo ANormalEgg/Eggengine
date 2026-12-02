@@ -20,7 +20,7 @@ def egg_engine():
     "Pixelquest": [["main"],["pixel quest"]],
     "Hangman":[["play_hangman"],["Hangman"]],
     "Maze": [["gameloop"],["maze"]],
-    "Bulls and Cows": [["bull_cow"], ["Bull and cow.py"]],
+    "Bulls and Cows": [["bull_cow"], ["Bulls_and_cows.py"]],
     "TextRPG":[["load_game"],["AlexSzoupRpg"]], 
     "Plane Clash":[["play_game"],["Planeclash"]],
     "H_Alpha_RPG":[["gameloop"],["H_alpha_RPG"]],
